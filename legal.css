@@ -1,0 +1,98 @@
+/* Shared styles for Clover Luxury Homes legal pages */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --vp:  #0d2016;
+  --vo:  #16301e;
+  --oro: #c8a040;
+  --oro2:#ddb55a;
+  --cr:  #f3ede2;
+  --bl:  #f9f7f1;
+  --gv:  #788a7a;
+  --D:   'Cormorant Garamond', Georgia, serif;
+  --B:   'Jost', -apple-system, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--B);
+  background: var(--bl);
+  color: var(--vo);
+  font-weight: 300;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: var(--vp); }
+::-webkit-scrollbar-thumb { background: var(--oro); }
+
+a { color: var(--oro); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 2px; }
+
+/* Header */
+.legal-nav {
+  position: sticky; top: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.1rem clamp(1.25rem, 5vw, 4rem);
+  background: rgba(13,32,22,0.97);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(200,160,64,0.25);
+}
+.legal-logo { display: flex; align-items: center; gap: 0.75rem; }
+.legal-logo span {
+  font-family: var(--D); font-size: 1.35rem; font-weight: 500;
+  color: var(--cr); letter-spacing: 0.2em;
+}
+.legal-logo em { font-style: normal; color: var(--oro); }
+.legal-back {
+  font-family: var(--B); font-size: 0.72rem; font-weight: 500;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--cr);
+}
+.legal-back:hover { color: var(--oro); text-decoration: none; }
+
+/* Content */
+.legal-wrap { max-width: 820px; margin: 0 auto; padding: clamp(2.5rem, 6vw, 5rem) clamp(1.25rem, 5vw, 2rem) 5rem; }
+.legal-kicker {
+  font-family: var(--B); font-size: 0.72rem; font-weight: 500;
+  letter-spacing: 0.28em; text-transform: uppercase; color: var(--oro);
+  margin-bottom: 0.9rem;
+}
+.legal-title {
+  font-family: var(--D); font-weight: 400; font-size: clamp(2.1rem, 6vw, 3.1rem);
+  color: var(--vp); line-height: 1.1; margin-bottom: 0.6rem;
+}
+.legal-updated { font-size: 0.8rem; color: var(--gv); margin-bottom: 2.5rem; }
+
+.legal-content h2 {
+  font-family: var(--D); font-weight: 500; font-size: 1.5rem; color: var(--vp);
+  margin: 2.4rem 0 0.8rem; padding-top: 1.6rem;
+  border-top: 1px solid rgba(120,138,122,0.2);
+}
+.legal-content h2:first-of-type { border-top: none; padding-top: 0; }
+.legal-content h3 { font-family: var(--B); font-weight: 500; font-size: 1rem; color: var(--vo); margin: 1.4rem 0 0.5rem; }
+.legal-content p { font-size: 0.94rem; margin-bottom: 1rem; }
+.legal-content ul, .legal-content ol { margin: 0 0 1rem 1.25rem; }
+.legal-content li { font-size: 0.94rem; margin-bottom: 0.5rem; }
+.legal-content strong { font-weight: 500; color: var(--vo); }
+
+/* placeholder marker for data the owner must fill in */
+.legal-content .fill {
+  background: rgba(200,160,64,0.16);
+  color: #8a6d1f; font-weight: 500; padding: 0.05em 0.4em; border-radius: 2px;
+}
+
+.legal-table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1.5rem; font-size: 0.88rem; }
+.legal-table th, .legal-table td { text-align: left; padding: 0.7rem 0.9rem; border: 1px solid rgba(120,138,122,0.25); vertical-align: top; }
+.legal-table th { background: rgba(120,138,122,0.1); font-weight: 500; color: var(--vp); }
+
+/* Footer */
+.legal-foot {
+  background: var(--vp); color: rgba(243,237,226,0.75);
+  text-align: center; padding: 2rem 1.25rem;
+  font-size: 0.8rem;
+  display: flex; flex-direction: column; gap: 0.75rem; align-items: center;
+}
+.legal-foot-links { display: flex; gap: 1.5rem; flex-wrap: wrap; justify-content: center; }
+.legal-foot-links a { color: rgba(243,237,226,0.75); }
+.legal-foot-links a:hover { color: var(--oro); }
