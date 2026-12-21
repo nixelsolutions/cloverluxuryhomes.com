@@ -82,6 +82,10 @@
       isolation: isolate;
     }
 
+    /* when the content is scaled to fit, the card is exactly one screen tall */
+    .card.fit { height: 100vh; height: 100svh; }
+    html { overflow-x: hidden; }
+
     /* paper grain */
     .card::before {
       content: "";
@@ -519,7 +523,26 @@
       langButtons.forEach(function (b) {
         b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
       });
+      fit();
     }
+
+    /* ── Fit the whole card in one screen, no scrolling ────── */
+    function fit() {
+      var cardEl = document.getElementById('card');
+      var content = cardEl.querySelector('.content');
+      var cs = getComputedStyle(cardEl);
+      cardEl.classList.add('fit');
+      content.style.transform = '';
+      var room = cardEl.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+      var k = room / content.offsetHeight;
+      if (k >= 1) return;
+      /* too small to read (e.g. a phone on its side): let it scroll instead */
+      if (k < .6) { cardEl.classList.remove('fit'); return; }
+      content.style.transform = 'scale(' + k.toFixed(4) + ')';
+    }
+    window.addEventListener('resize', fit);
+    window.addEventListener('load', fit);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
 
     applyLang(detectLang());
 
