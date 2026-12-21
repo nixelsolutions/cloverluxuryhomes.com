@@ -758,6 +758,8 @@
     }
     .contacto-meta { display: flex; flex-direction: column; gap: 1.5rem; }
     .cm-item {}
+    a.cm-value { text-decoration: none; transition: color 0.3s; }
+    a.cm-value:hover { color: var(--oro2); }
     .cm-label {
       font-size: 0.68rem; font-weight: 500;
       letter-spacing: 0.28em; text-transform: uppercase;
@@ -1463,12 +1465,12 @@
       <div class="contacto-meta reveal d2">
         <div class="cm-item">
           <span class="cm-label">Email</span>
-          <span class="cm-value">clover@cloverluxuryhomes.com</span>
+          <a class="cm-value" href="mailto:clover@cloverluxuryhomes.com">clover@cloverluxuryhomes.com</a>
         </div>
         <div class="cm-item">
           <span class="cm-label">Teléfono</span>
-          <span class="cm-value">+34 695 57 84 46</span>
-          <span class="cm-value">+34 655 83 10 26</span>
+          <a class="cm-value" href="tel:+34695578446">+34 695 57 84 46</a>
+          <a class="cm-value" href="tel:+34655831026">+34 655 83 10 26</a>
         </div>
         <div class="cm-item">
           <span class="cm-label">Oficinas</span>
@@ -1557,9 +1559,9 @@
       <div class="footer-col">
         <h4 class="footer-col-title">Contacto</h4>
         <ul>
-          <li><a href="#">clover@cloverluxuryhomes.com</a></li>
-          <li><a href="#">+34 695 57 84 46</a></li>
-          <li><a href="#">+34 655 83 10 26</a></li>
+          <li><a href="mailto:clover@cloverluxuryhomes.com">clover@cloverluxuryhomes.com</a></li>
+          <li><a href="tel:+34695578446">+34 695 57 84 46</a></li>
+          <li><a href="tel:+34655831026">+34 655 83 10 26</a></li>
           <li><a href="#">Castelldefels</a></li>
         </ul>
       </div>
