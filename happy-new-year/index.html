@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Feliz 2027 | Clover Luxury Homes</title>
-  <meta name="description" content="Un 2027 para construir nuevos recuerdos. Clover Luxury Homes le desea un feliz Año Nuevo.">
+  <meta name="description" content="Un 2027 para construir nuevos recuerdos. Clover Luxury Homes os desea un feliz Año Nuevo.">
   <meta name="author" content="Clover Luxury Homes">
   <link rel="canonical" href="https://cloverluxuryhomes.com/happy-new-year/">
   <meta name="theme-color" content="#0a2a1c">
@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Clover Luxury Homes">
   <meta property="og:title" content="Un 2027 para construir nuevos recuerdos">
-  <meta property="og:description" content="Que su hogar sea el escenario de sus mejores momentos y el refugio de sus mayores sueños. ¡Feliz Año Nuevo!">
+  <meta property="og:description" content="Que vuestro hogar sea el escenario de vuestros mejores momentos y el santuario de vuestros sueños más grandes. ¡Feliz Año Nuevo!">
   <meta property="og:url" content="https://cloverluxuryhomes.com/happy-new-year/">
   <meta property="og:image" content="https://cloverluxuryhomes.com/happy-new-year/clover-feliz-2027.jpeg">
   <meta property="og:image:width" content="1152">
@@ -201,15 +201,15 @@
     }
 
     .emblem {
-      width: clamp(88px, 15.5vmin, 150px);
-      height: auto;
+      height: clamp(124px, 22vmin, 205px);
+      width: auto;
       overflow: visible;
       filter: drop-shadow(0 0 14px rgba(238, 207, 138, .22));
     }
     .emblem path {
       fill: none;
       stroke: url(#foil-stroke);
-      stroke-width: 1.9;
+      stroke-width: 1.7;
       stroke-linecap: round;
       stroke-linejoin: round;
       stroke-dasharray: 1;
@@ -226,12 +226,12 @@
       opacity: 0;
       animation: tint 1.6s ease forwards;
       animation-delay: calc(1.6s + var(--d, 0s));
-      --to: .1;
+      --to: .16;
     }
     .emblem .gem { --to: 1; }
     @keyframes tint { to { opacity: var(--to); } }
     .emblem .petals {
-      transform-origin: 100px 100px;
+      transform-origin: 60px 62px;
       animation: emblem-turn 2.6s cubic-bezier(.3, 0, .1, 1) .35s both;
     }
     @keyframes emblem-turn { from { rotate: -90deg; scale: .82; } to { rotate: 0deg; scale: 1; } }
@@ -376,7 +376,7 @@
     /* short landscape phones: keep the card from feeling cramped */
     @media (max-height: 520px) and (orientation: landscape) {
       :root { --corner: clamp(80px, 24vh, 130px); }
-      .emblem { width: 64px; }
+      .emblem { height: 96px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -401,25 +401,33 @@
     <div class="corner br" aria-hidden="true"></div>
 
     <div class="content">
-      <svg class="emblem" viewBox="0 0 200 200" role="img" aria-label="Clover Luxury Homes">
+      <svg class="emblem" viewBox="0 0 120 234" role="img" aria-label="Clover Luxury Homes">
         <defs>
-          <linearGradient id="foil-stroke" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="180" y2="180">
+          <linearGradient id="foil-stroke" gradientUnits="userSpaceOnUse" x1="10" y1="10" x2="110" y2="224">
             <stop offset="0" stop-color="#eecf8a"/>
-            <stop offset=".35" stop-color="#fff4cf"/>
-            <stop offset=".6" stop-color="#c8a040"/>
-            <stop offset="1" stop-color="#eecf8a"/>
+            <stop offset=".3" stop-color="#fff4cf"/>
+            <stop offset=".55" stop-color="#c8a040"/>
+            <stop offset=".8" stop-color="#eecf8a"/>
+            <stop offset="1" stop-color="#c8a040"/>
           </linearGradient>
         </defs>
+        <!-- the key's bow: a clover of eight petals with a star at each compass point -->
         <g class="petals">
           <g class="petal">
-            <path class="leaf-fill" d="M100 96 C91 84 64 72 62 48 C61 30 84 22 100 40 C116 22 139 30 138 48 C136 72 109 84 100 96Z"/>
-            <path class="leaf-edge" pathLength="1" d="M100 96 C91 84 64 72 62 48 C61 30 84 22 100 40 C116 22 139 30 138 48 C136 72 109 84 100 96Z"/>
-            <path class="leaf-fine" pathLength="1" style="--d:.35s" d="M100 85 C93 76 73 66 72 49 C71 37 88 33 100 47 C112 33 129 37 128 49 C127 66 107 76 100 85Z"/>
-            <path class="leaf-fine" pathLength="1" style="--d:.7s" d="M100 96 L100 47"/>
-            <path class="leaf-fine" pathLength="1" style="--d:.9s" d="M100 80 C92 73 84 63 82 50 M100 80 C108 73 116 63 118 50"/>
-            <path class="leaf-fine" pathLength="1" style="--d:1.05s" d="M100 68 C96 63 92 57 91 49 M100 68 C104 63 108 57 109 49"/>
-            <path class="gem" style="--d:1.5s" transform="rotate(45 100 100)" d="M100 27.5 L102.7 33 L100 38.5 L97.3 33Z"/>
+            <path class="leaf-fill" transform="translate(60 62) rotate(-28)" d="M0 -7 C-3 -16 -8 -24 -8 -31 A8 8 0 0 1 8 -31 C8 -24 3 -16 0 -7Z"/>
+            <path class="leaf-edge" pathLength="1" style="--d:0s" transform="translate(60 62) rotate(-28)" d="M0 -7 C-3 -16 -8 -24 -8 -31 A8 8 0 0 1 8 -31 C8 -24 3 -16 0 -7Z"/>
+            <path class="leaf-fill" transform="translate(60 62) rotate(28)" d="M0 -7 C-3 -16 -8 -24 -8 -31 A8 8 0 0 1 8 -31 C8 -24 3 -16 0 -7Z"/>
+            <path class="leaf-edge" pathLength="1" style="--d:.25s" transform="translate(60 62) rotate(28)" d="M0 -7 C-3 -16 -8 -24 -8 -31 A8 8 0 0 1 8 -31 C8 -24 3 -16 0 -7Z"/>
+            <path class="gem" style="--d:.9s" transform="translate(60 62)" d="M0 -56 Q1.5 -43.5 9 -42 Q1.5 -40.5 0 -30 Q-1.5 -40.5 -9 -42 Q-1.5 -43.5 0 -56Z"/>
           </g>
+          <path class="leaf-fine" pathLength="1" style="--d:.8s" d="M60 58 A4 4 0 1 0 60.01 58Z"/>
+        </g>
+        <!-- collar, shaft and bit -->
+        <g class="key">
+          <path class="leaf-fill" d="M50.5 121 H69.5 A3.5 3.5 0 0 1 69.5 128 H50.5 A3.5 3.5 0 0 1 50.5 121Z"/>
+          <path class="leaf-edge" pathLength="1" style="--d:1.3s" d="M50.5 121 H69.5 A3.5 3.5 0 0 1 69.5 128 H50.5 A3.5 3.5 0 0 1 50.5 121Z"/>
+          <path class="leaf-fill" d="M55.5 133 H64.5 V193 H77 V202 H70.5 V206.5 H77 V215.5 H64.5 V223 Q64.5 227.5 60 227.5 Q55.5 227.5 55.5 223Z"/>
+          <path class="leaf-edge" pathLength="1" style="--d:1.5s" d="M55.5 133 H64.5 V193 H77 V202 H70.5 V206.5 H77 V215.5 H64.5 V223 Q64.5 227.5 60 227.5 Q55.5 227.5 55.5 223Z"/>
         </g>
       </svg>
 
@@ -432,7 +440,7 @@
       </h1>
 
       <p class="message rise" style="--at:4.5s">
-        <span data-i18n="wish">Que su hogar sea el escenario de sus mejores momentos y el refugio de sus mayores sueños.</span>
+        <span data-i18n="wish">Que vuestro hogar sea el escenario de vuestros mejores momentos y el santuario de vuestros sueños más grandes.</span>
         <span data-i18n="greet">¡Feliz Año Nuevo!</span>
       </p>
 
@@ -491,23 +499,23 @@
       es: {
         title: 'Feliz 2027 | Clover Luxury Homes',
         h1: 'Un 2027 para construir', h2: 'nuevos recuerdos',
-        wish: 'Que su hogar sea el escenario de sus mejores momentos y el refugio de sus mayores sueños.',
+        wish: 'Que vuestro hogar sea el escenario de vuestros mejores momentos y el santuario de vuestros sueños más grandes.',
         greet: '¡Feliz Año Nuevo!',
         count: 'Cuenta atrás para 2027',
         d: 'días', h: 'horas', m: 'min', s: 'seg'
       },
       ca: {
-        title: 'Bon Any 2027 | Clover Luxury Homes',
+        title: 'Feliç 2027 | Clover Luxury Homes',
         h1: 'Un 2027 per construir', h2: 'nous records',
-        wish: 'Que la seva llar sigui l\u2019escenari dels seus millors moments i el refugi dels seus grans somnis.',
-        greet: 'Bon Any Nou!',
+        wish: 'Que la vostra llar sigui l\u2019escenari dels vostres millors moments i el santuari dels vostres somnis més grans.',
+        greet: 'Feliç Any Nou!',
         count: 'Compte enrere per al 2027',
         d: 'dies', h: 'hores', m: 'min', s: 'seg'
       },
       en: {
         title: 'Happy 2027 | Clover Luxury Homes',
         h1: 'A 2027 to build', h2: 'new memories',
-        wish: 'May your home be the setting for your best moments and the sanctuary for your greatest dreams.',
+        wish: 'May your home be the setting for your finest moments and the sanctuary of your greatest dreams.',
         greet: 'Happy New Year!',
         count: 'Countdown to 2027',
         d: 'days', h: 'hours', m: 'min', s: 'sec'
@@ -583,7 +591,7 @@
     var petal = document.querySelector('.petal');
     [90, 180, 270].forEach(function (deg) {
       var copy = petal.cloneNode(true);
-      copy.setAttribute('transform', 'rotate(' + deg + ' 100 100)');
+      copy.setAttribute('transform', 'rotate(' + deg + ' 60 62)');
       petal.parentNode.appendChild(copy);
     });
 
