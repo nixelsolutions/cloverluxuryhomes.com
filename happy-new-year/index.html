@@ -84,6 +84,8 @@
 
     /* when the content is scaled to fit, the card is exactly one screen tall */
     .card.fit { height: 100vh; height: 100svh; }
+    /* overflowing content starts at the top padding, so shrink it from there */
+    .card.fit .content { transform-origin: 50% 0; }
     html { overflow-x: hidden; }
 
     /* paper grain */
@@ -561,7 +563,7 @@
       var k = room / content.offsetHeight;
       if (k >= 1) return;
       /* too small to read (e.g. a phone on its side): let it scroll instead */
-      if (k < .6) { cardEl.classList.remove('fit'); return; }
+      if (k < .5) { cardEl.classList.remove('fit'); return; }
       content.style.transform = 'scale(' + k.toFixed(4) + ')';
     }
     window.addEventListener('resize', fit);
