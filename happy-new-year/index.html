@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Feliz 2027 | Clover Luxury Homes</title>
+  <meta name="description" content="Un 2027 para construir nuevos recuerdos. Clover Luxury Homes le desea un feliz Año Nuevo.">
+  <meta name="author" content="Clover Luxury Homes">
+  <link rel="canonical" href="https://cloverluxuryhomes.com/happy-new-year/">
+  <meta name="theme-color" content="#0a2a1c">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Clover Luxury Homes">
+  <meta property="og:title" content="Un 2027 para construir nuevos recuerdos">
+  <meta property="og:description" content="Que su hogar sea el escenario de sus mejores momentos y el refugio de sus mayores sueños. ¡Feliz Año Nuevo!">
+  <meta property="og:url" content="https://cloverluxuryhomes.com/happy-new-year/">
+  <meta property="og:image" content="https://cloverluxuryhomes.com/happy-new-year/clover-feliz-2027.jpeg">
+  <meta property="og:image:width" content="1152">
+  <meta property="og:image:height" content="864">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://cloverluxuryhomes.com/happy-new-year/clover-feliz-2027.jpeg">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='8' fill='%230d2016'/%3E%3Ccircle cx='15' cy='15' r='8.5' fill='%23c8a040'/%3E%3Ccircle cx='29' cy='15' r='8.5' fill='%23c8a040'/%3E%3Ccircle cx='15' cy='29' r='8.5' fill='%23c8a040'/%3E%3Ccircle cx='29' cy='29' r='8.5' fill='%23c8a040'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400&family=Playball&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --green-deep: #071f15;
+      --green:      #0e3a28;
+      --green-lit:  #17523a;
+      --gold-dark:  #a97c2a;
+      --gold:       #c8a040;
+      --gold-lit:   #eecf8a;
+      --gold-white: #fff4cf;
+      --cream:      #f3ede2;
+
+      --script: 'Playball', 'Snell Roundhand', cursive;
+      --serif:  'Cormorant Garamond', Georgia, serif;
+      --sans:   'Jost', 'Avenir Next', sans-serif;
+
+      --inset:  clamp(10px, 2.4vw, 34px);
+      --corner: clamp(92px, 21vw, 250px);
+      --foil: linear-gradient(105deg,
+        var(--gold-dark) 0%, var(--gold-lit) 18%, var(--gold-white) 30%,
+        var(--gold) 44%, var(--gold-dark) 58%, var(--gold-lit) 76%,
+        var(--gold) 90%, var(--gold-dark) 100%);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { -webkit-text-size-adjust: 100%; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100svh;
+      background: var(--green-deep);
+      color: var(--cream);
+      font-family: var(--serif);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* ── The card ─────────────────────────────────────────── */
+    .card {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding:
+        calc(var(--inset) + env(safe-area-inset-top, 0px) + clamp(30px, 5vmin, 56px))
+        calc(var(--inset) + clamp(22px, 6vw, 80px))
+        calc(var(--inset) + env(safe-area-inset-bottom, 0px) + clamp(30px, 5vmin, 56px));
+      background:
+        radial-gradient(120% 85% at 50% 38%, var(--green-lit) 0%, var(--green) 42%, var(--green-deep) 100%);
+      overflow: hidden;
+      isolation: isolate;
+    }
+
+    /* paper grain */
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      opacity: .16;
+      mix-blend-mode: soft-light;
+      pointer-events: none;
+    }
+
+    /* a soft light that follows the pointer, like tilting foil under a lamp */
+    .card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: radial-gradient(38vmax 38vmax at var(--mx, 50%) var(--my, 30%),
+        rgba(238, 207, 138, .13), transparent 70%);
+      pointer-events: none;
+      transition: opacity .6s;
+    }
+
+    #sparkles {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* ── Double gold frame ────────────────────────────────── */
+    .frame {
+      position: absolute;
+      inset: calc(var(--inset) + env(safe-area-inset-top, 0px)) var(--inset)
+             calc(var(--inset) + env(safe-area-inset-bottom, 0px));
+      border: 1.5px solid var(--gold);
+      pointer-events: none;
+      z-index: 1;
+      animation: frame-in 1.8s cubic-bezier(.6, 0, .2, 1) both;
+    }
+    .frame::before {
+      content: "";
+      position: absolute;
+      inset: clamp(4px, .7vw, 8px);
+      border: 1px solid rgba(221, 181, 90, .65);
+    }
+    @keyframes frame-in {
+      from { clip-path: inset(0 100% 100% 0); opacity: 0; }
+      20%  { opacity: 1; }
+      to   { clip-path: inset(0 0 0 0); opacity: 1; }
+    }
+
+    /* ── Corner flourishes ────────────────────────────────── */
+    .corner {
+      position: absolute;
+      width: var(--corner);
+      height: var(--corner);
+      pointer-events: none;
+      z-index: 2;
+      --ox: var(--inset);
+      --oy: var(--inset);
+    }
+    .corner svg { display: block; width: 100%; height: 100%; overflow: visible; }
+    .corner.tl { top: calc(var(--oy) + env(safe-area-inset-top, 0px)); left: var(--ox); }
+    .corner.tr { top: calc(var(--oy) + env(safe-area-inset-top, 0px)); right: var(--ox); transform: scaleX(-1); }
+    .corner.bl { bottom: calc(var(--oy) + env(safe-area-inset-bottom, 0px)); left: var(--ox); transform: scaleY(-1); }
+    .corner.br { bottom: calc(var(--oy) + env(safe-area-inset-bottom, 0px)); right: var(--ox); transform: scale(-1, -1); }
+
+    .vine {
+      fill: none;
+      stroke: var(--gold);
+      stroke-width: 1.3;
+      stroke-linecap: round;
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: draw 2.2s cubic-bezier(.5, 0, .2, 1) forwards;
+      animation-delay: calc(.9s + var(--d, 0s));
+    }
+    .leaf, .mini {
+      transform-box: fill-box;
+      transform-origin: 0% 50%;
+      opacity: 0;
+      animation: sprout .9s cubic-bezier(.2, .9, .3, 1.3) forwards;
+      animation-delay: calc(1.5s + var(--d, 0s));
+    }
+    .mini { transform-origin: 50% 50%; }
+    .leaf path:first-child { fill: rgba(200, 160, 64, .16); stroke: var(--gold); stroke-width: 1; }
+    .leaf path:last-child  { fill: none; stroke: var(--gold); stroke-width: .7; }
+    .mini path { fill: var(--gold-lit); }
+    .mini .sway {
+      transform-box: fill-box;
+      transform-origin: 50% 50%;
+      animation: sway 7s ease-in-out infinite;
+      animation-delay: var(--d, 0s);
+    }
+    @keyframes draw   { to { stroke-dashoffset: 0; } }
+    @keyframes sprout { from { opacity: 0; scale: .2; } to { opacity: 1; scale: 1; } }
+    @keyframes sway   { 0%, 100% { rotate: -7deg; } 50% { rotate: 9deg; } }
+
+    /* ── Content ──────────────────────────────────────────── */
+    .content {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      max-width: 46rem;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .emblem {
+      width: clamp(80px, 14vmin, 140px);
+      height: auto;
+      overflow: visible;
+      filter: drop-shadow(0 0 14px rgba(238, 207, 138, .22));
+    }
+    .emblem path {
+      fill: none;
+      stroke: url(#foil-stroke);
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 1;
+      stroke-dashoffset: 1;
+      animation: draw 2s cubic-bezier(.55, 0, .2, 1) forwards;
+      animation-delay: calc(.35s + var(--d, 0s));
+    }
+    .emblem .petals {
+      transform-origin: 100px 100px;
+      animation: emblem-turn 2.6s cubic-bezier(.3, 0, .1, 1) .35s both;
+    }
+    @keyframes emblem-turn { from { rotate: -90deg; scale: .82; } to { rotate: 0deg; scale: 1; } }
+
+    .wordmark {
+      margin: clamp(.6rem, 1.8vmin, 1.1rem) 0 0;
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(2rem, 6.4vmin, 3.5rem);
+      letter-spacing: .09em;
+      line-height: 1;
+      padding-left: .09em;
+    }
+    .tagline {
+      margin: .45em 0 0;
+      font-family: var(--sans);
+      font-weight: 300;
+      font-size: clamp(.72rem, 2.1vmin, 1.05rem);
+      letter-spacing: .34em;
+      padding-left: .34em;
+      color: var(--gold-lit);
+    }
+
+    .foil {
+      background: var(--foil);
+      background-size: 240% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shimmer 9s linear infinite;
+    }
+    @keyframes shimmer { from { background-position: 120% 0; } to { background-position: -120% 0; } }
+
+    .rise {
+      opacity: 0;
+      animation: rise 1.4s cubic-bezier(.2, .7, .2, 1) forwards;
+      animation-delay: var(--at, 0s);
+    }
+    @keyframes rise { from { opacity: 0; translate: 0 14px; filter: blur(6px); } to { opacity: 1; translate: 0 0; filter: blur(0); } }
+
+    .headline {
+      margin: clamp(1.1rem, 3.6vmin, 2.6rem) 0 0;
+      font-family: var(--script);
+      font-weight: 400;
+      font-size: clamp(1.6rem, min(7.4vw, 8.4vmin), 5rem);
+      line-height: 1;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, .25);
+    }
+    .headline .line {
+      display: block;
+      padding: .12em .15em .2em;
+      margin: -.12em 0 -.2em;
+      /* written on, left to right */
+      clip-path: inset(-10% 100% -10% 0);
+      animation: write 1.5s cubic-bezier(.5, 0, .25, 1) forwards, shimmer 9s linear infinite;
+      animation-delay: var(--at, 0s), 0s;
+    }
+    @keyframes write { to { clip-path: inset(-10% -2% -10% 0); } }
+
+    .message {
+      margin: clamp(1rem, 3vmin, 2rem) 0 0;
+      max-width: 34em;
+      font-size: clamp(1.08rem, 2.7vmin, 1.55rem);
+      line-height: 1.45;
+      text-wrap: balance;
+    }
+    .message span { display: block; }
+
+    .countdown {
+      margin: clamp(1.1rem, 3vmin, 2rem) 0 0;
+      padding: 0;
+    }
+    .countdown[hidden] { display: none; }
+    .countdown p {
+      margin: 0 0 .5rem;
+      font-style: italic;
+      font-size: clamp(.92rem, 2.3vmin, 1.1rem);
+      color: var(--gold-lit);
+    }
+    .countdown dl {
+      display: flex;
+      justify-content: center;
+      gap: clamp(1rem, 4.5vw, 2.4rem);
+      margin: 0;
+    }
+    .countdown div { display: flex; flex-direction: column-reverse; min-width: 2.6em; }
+    .countdown dd {
+      margin: 0;
+      font-size: clamp(1.5rem, 4.4vmin, 2.4rem);
+      font-weight: 500;
+      line-height: 1;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    .countdown dt {
+      margin-top: .35em;
+      font-family: var(--sans);
+      font-weight: 300;
+      font-size: .78rem;
+      letter-spacing: .12em;
+      color: rgba(243, 237, 226, .72);
+    }
+
+    .site {
+      display: inline-block;
+      margin-top: clamp(.9rem, 2.6vmin, 2rem);
+      font-size: clamp(1rem, 2.5vmin, 1.25rem);
+      letter-spacing: .03em;
+      color: var(--gold-lit);
+      text-decoration: none;
+      padding: .5em .2em .3em;
+      background: linear-gradient(var(--gold), var(--gold)) 50% 100% / 0% 1px no-repeat;
+      transition: background-size .5s cubic-bezier(.2, .7, .2, 1), color .3s;
+    }
+    .site:hover, .site:focus-visible { background-size: 100% 1px; color: var(--gold-white); }
+
+    .langs {
+      display: flex;
+      gap: .4rem;
+      margin-top: clamp(.2rem, 1vmin, .8rem);
+    }
+    .langs button {
+      appearance: none;
+      background: none;
+      border: 0;
+      border-bottom: 1px solid transparent;
+      padding: .6em .55em .3em;
+      min-height: 40px;
+      font: 300 .86rem var(--sans);
+      letter-spacing: .06em;
+      color: rgba(243, 237, 226, .6);
+      cursor: pointer;
+      transition: color .3s, border-color .3s;
+    }
+    .langs button:hover { color: var(--cream); }
+    .langs button[aria-pressed="true"] { color: var(--gold-lit); border-bottom-color: var(--gold); }
+
+    :focus-visible { outline: 1.5px solid var(--gold-lit); outline-offset: 4px; border-radius: 2px; }
+
+    [data-i18n] { transition: opacity .35s; }
+    .swapping [data-i18n] { opacity: 0; }
+
+    /* short landscape phones: keep the card from feeling cramped */
+    @media (max-height: 520px) and (orientation: landscape) {
+      :root { --corner: clamp(80px, 24vh, 130px); }
+      .emblem { width: 64px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: .01s !important;
+        animation-delay: 0s !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01s !important;
+      }
+      .mini .sway { animation: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="card" id="card">
+    <canvas id="sparkles" aria-hidden="true"></canvas>
+    <div class="frame" aria-hidden="true"></div>
+    <div class="corner tl" aria-hidden="true"></div>
+    <div class="corner tr" aria-hidden="true"></div>
+    <div class="corner bl" aria-hidden="true"></div>
+    <div class="corner br" aria-hidden="true"></div>
+
+    <div class="content">
+      <svg class="emblem" viewBox="0 0 200 200" role="img" aria-label="Clover Luxury Homes">
+        <defs>
+          <linearGradient id="foil-stroke" gradientUnits="userSpaceOnUse" x1="20" y1="20" x2="180" y2="180">
+            <stop offset="0" stop-color="#eecf8a"/>
+            <stop offset=".35" stop-color="#fff4cf"/>
+            <stop offset=".6" stop-color="#c8a040"/>
+            <stop offset="1" stop-color="#eecf8a"/>
+          </linearGradient>
+        </defs>
+        <g class="petals">
+          <g class="petal">
+            <path pathLength="1" d="M100 100 C68 82 46 60 58 36 C68 17 92 19 100 40 C108 19 132 17 142 36 C154 60 132 82 100 100Z"/>
+            <path pathLength="1" style="--d:.35s" d="M100 92 C77 78 61 61 69 43 C76 30 93 32 100 48 C107 32 124 30 131 43 C139 61 123 78 100 92Z"/>
+            <path pathLength="1" style="--d:.7s" d="M100 100 L100 40"/>
+            <path pathLength="1" style="--d:.9s" d="M100 82 C90 72 82 62 80 50 M100 82 C110 72 118 62 120 50"/>
+          </g>
+        </g>
+      </svg>
+
+      <p class="wordmark foil rise" style="--at:1.7s">CLOVER</p>
+      <p class="tagline rise" style="--at:2s">LUXURY HOMES</p>
+
+      <h1 class="headline">
+        <span class="line foil" style="--at:2.7s" data-i18n="h1">Un 2027 para construir</span>
+        <span class="line foil" style="--at:3.5s" data-i18n="h2">nuevos recuerdos</span>
+      </h1>
+
+      <p class="message rise" style="--at:4.5s">
+        <span data-i18n="wish">Que su hogar sea el escenario de sus mejores momentos y el refugio de sus mayores sueños.</span>
+        <span data-i18n="greet">¡Feliz Año Nuevo!</span>
+      </p>
+
+      <section class="countdown rise" id="countdown" style="--at:5s" hidden>
+        <p data-i18n="count">Cuenta atrás para 2027</p>
+        <dl>
+          <div><dt data-i18n="d">días</dt><dd id="cd-d">0</dd></div>
+          <div><dt data-i18n="h">horas</dt><dd id="cd-h">00</dd></div>
+          <div><dt data-i18n="m">min</dt><dd id="cd-m">00</dd></div>
+          <div><dt data-i18n="s">seg</dt><dd id="cd-s">00</dd></div>
+        </dl>
+      </section>
+
+      <a class="site rise" style="--at:5.3s" href="https://cloverluxuryhomes.com/">cloverluxuryhomes.com</a>
+
+      <nav class="langs rise" style="--at:5.5s" aria-label="Idioma / Llengua / Language">
+        <button type="button" data-lang="es" lang="es">Español</button>
+        <button type="button" data-lang="ca" lang="ca">Català</button>
+        <button type="button" data-lang="en" lang="en">English</button>
+      </nav>
+    </div>
+  </main>
+
+  <template id="corner-art">
+    <svg viewBox="0 0 200 200" fill="none">
+      <!-- vines -->
+      <path class="vine" pathLength="1" d="M22 22 C52 4 88 34 124 18 C150 7 172 20 192 8"/>
+      <path class="vine" pathLength="1" style="--d:.15s" d="M22 22 C4 52 34 88 18 124 C7 150 20 172 8 192"/>
+      <path class="vine" pathLength="1" style="--d:.5s" d="M30 30 C62 26 86 50 72 68 C62 80 44 72 50 58 C54 50 64 52 64 59"/>
+      <path class="vine" pathLength="1" style="--d:.8s" d="M96 24 C108 40 128 44 136 34 C142 26 132 18 127 26"/>
+      <path class="vine" pathLength="1" style="--d:.9s" d="M24 96 C40 108 44 128 34 136 C26 142 18 132 26 127"/>
+      <!-- leaves -->
+      <g transform="translate(124 18) rotate(-38)"><g class="leaf" style="--d:.5s"><path d="M0 0 C7 -11 22 -11 31 0 C22 11 7 11 0 0Z"/><path d="M0 0 L31 0"/></g></g>
+      <g transform="translate(150 12) rotate(28)"><g class="leaf" style="--d:.65s"><path d="M0 0 C6 -9 18 -9 26 0 C18 9 6 9 0 0Z"/><path d="M0 0 L26 0"/></g></g>
+      <g transform="translate(172 12) rotate(-22)"><g class="leaf" style="--d:.8s"><path d="M0 0 C5 -8 15 -8 22 0 C15 8 5 8 0 0Z"/><path d="M0 0 L22 0"/></g></g>
+      <g transform="translate(18 124) rotate(128)"><g class="leaf" style="--d:.6s"><path d="M0 0 C7 -11 22 -11 31 0 C22 11 7 11 0 0Z"/><path d="M0 0 L31 0"/></g></g>
+      <g transform="translate(12 150) rotate(62)"><g class="leaf" style="--d:.75s"><path d="M0 0 C6 -9 18 -9 26 0 C18 9 6 9 0 0Z"/><path d="M0 0 L26 0"/></g></g>
+      <g transform="translate(12 172) rotate(112)"><g class="leaf" style="--d:.9s"><path d="M0 0 C5 -8 15 -8 22 0 C15 8 5 8 0 0Z"/><path d="M0 0 L22 0"/></g></g>
+      <g transform="translate(70 22) rotate(-52)"><g class="leaf" style="--d:.4s"><path d="M0 0 C5 -8 15 -8 22 0 C15 8 5 8 0 0Z"/><path d="M0 0 L22 0"/></g></g>
+      <g transform="translate(22 70) rotate(142)"><g class="leaf" style="--d:.45s"><path d="M0 0 C5 -8 15 -8 22 0 C15 8 5 8 0 0Z"/><path d="M0 0 L22 0"/></g></g>
+      <!-- little clovers -->
+      <g transform="translate(44 44) scale(1.25)"><g class="mini" style="--d:.9s"><g class="sway" style="--d:-1s"><path d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(90)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(180)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(270)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/></g></g></g>
+      <g transform="translate(98 58) scale(.8)"><g class="mini" style="--d:1.15s"><g class="sway" style="--d:-3s"><path d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(90)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(180)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(270)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/></g></g></g>
+      <g transform="translate(58 100) scale(.9)"><g class="mini" style="--d:1.25s"><g class="sway" style="--d:-5s"><path d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(90)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(180)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(270)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/></g></g></g>
+      <g transform="translate(132 50) scale(.55)"><g class="mini" style="--d:1.4s"><g class="sway" style="--d:-2s"><path d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(90)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(180)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(270)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/></g></g></g>
+      <g transform="translate(50 134) scale(.55)"><g class="mini" style="--d:1.5s"><g class="sway" style="--d:-4s"><path d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(90)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(180)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/><path transform="rotate(270)" d="M0 -1C-3 -4 -6 -7 -4.5 -10.5C-3 -13 -.5 -12 0 -9.5C.5 -12 3 -13 4.5 -10.5C6 -7 3 -4 0 -1Z"/></g></g></g>
+    </svg>
+  </template>
+
+  <script>
+  (function () {
+    'use strict';
+
+    /* ── Languages ─────────────────────────────────────────── */
+    var COPY = {
+      es: {
+        title: 'Feliz 2027 | Clover Luxury Homes',
+        h1: 'Un 2027 para construir', h2: 'nuevos recuerdos',
+        wish: 'Que su hogar sea el escenario de sus mejores momentos y el refugio de sus mayores sueños.',
+        greet: '¡Feliz Año Nuevo!',
+        count: 'Cuenta atrás para 2027',
+        d: 'días', h: 'horas', m: 'min', s: 'seg'
+      },
+      ca: {
+        title: 'Bon Any 2027 | Clover Luxury Homes',
+        h1: 'Un 2027 per construir', h2: 'nous records',
+        wish: 'Que la seva llar sigui l\u2019escenari dels seus millors moments i el refugi dels seus grans somnis.',
+        greet: 'Bon Any Nou!',
+        count: 'Compte enrere per al 2027',
+        d: 'dies', h: 'hores', m: 'min', s: 'seg'
+      },
+      en: {
+        title: 'Happy 2027 | Clover Luxury Homes',
+        h1: 'A 2027 to build', h2: 'new memories',
+        wish: 'May your home be the setting for your best moments and the sanctuary for your greatest dreams.',
+        greet: 'Happy New Year!',
+        count: 'Countdown to 2027',
+        d: 'days', h: 'hours', m: 'min', s: 'sec'
+      }
+    };
+
+    function detectLang() {
+      var forced = new URLSearchParams(location.search).get('lang');
+      if (forced && COPY[forced.toLowerCase()]) return forced.toLowerCase();
+      var prefs = navigator.languages && navigator.languages.length
+        ? navigator.languages : [navigator.language || 'en'];
+      for (var i = 0; i < prefs.length; i++) {
+        var code = String(prefs[i]).toLowerCase().split('-')[0];
+        if (COPY[code]) return code;
+      }
+      return 'en';
+    }
+
+    var root = document.documentElement;
+    var langButtons = document.querySelectorAll('.langs button');
+
+    function applyLang(lang) {
+      var t = COPY[lang];
+      root.lang = lang;
+      document.title = t.title;
+      document.querySelectorAll('[data-i18n]').forEach(function (el) {
+        el.textContent = t[el.dataset.i18n];
+      });
+      langButtons.forEach(function (b) {
+        b.setAttribute('aria-pressed', String(b.dataset.lang === lang));
+      });
+    }
+
+    applyLang(detectLang());
+
+    langButtons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var lang = b.dataset.lang;
+        if (lang === root.lang) return;
+        document.body.classList.add('swapping');
+        setTimeout(function () {
+          applyLang(lang);
+          document.body.classList.remove('swapping');
+        }, 350);
+        try {
+          var url = new URL(location.href);
+          url.searchParams.set('lang', lang);
+          history.replaceState(null, '', url);
+        } catch (e) {}
+      });
+    });
+
+    /* ── Emblem: one petal, turned four times ──────────────── */
+    var petal = document.querySelector('.petal');
+    [90, 180, 270].forEach(function (deg) {
+      var copy = petal.cloneNode(true);
+      copy.setAttribute('transform', 'rotate(' + deg + ' 100 100)');
+      petal.parentNode.appendChild(copy);
+    });
+
+    /* ── Corner flourishes (one drawing, mirrored four times) ─ */
+    var art = document.getElementById('corner-art');
+    document.querySelectorAll('.corner').forEach(function (c) {
+      c.appendChild(art.content.cloneNode(true));
+    });
+
+    /* ── Gold dust and confetti ────────────────────────────── */
+    var card = document.getElementById('card');
+    var canvas = document.getElementById('sparkles');
+    var ctx = canvas.getContext('2d');
+    var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var GOLDS = ['#eecf8a', '#ddb55a', '#c8a040', '#fff4cf', '#a97c2a'];
+    var W = 0, H = 0, dpr = 1;
+    var dust = [], confetti = [];
+
+    function rand(a, b) { return a + Math.random() * (b - a); }
+    function pick(arr) { return arr[(Math.random() * arr.length) | 0]; }
+
+    function makeDust(anywhere) {
+      return {
+        x: rand(0, W),
+        y: anywhere ? rand(0, H) : -10,
+        r: rand(.6, 2.3),
+        vy: rand(5, 20),
+        sway: rand(6, 22),
+        phase: rand(0, Math.PI * 2),
+        twinkle: rand(.6, 2.2),
+        star: Math.random() < .22,
+        color: pick(GOLDS)
+      };
+    }
+
+    function resize() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = card.clientWidth;
+      H = card.clientHeight;
+      canvas.width = Math.round(W * dpr);
+      canvas.height = Math.round(H * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var want = Math.round(Math.min(90, Math.max(28, (W * H) / 16000)));
+      while (dust.length < want) dust.push(makeDust(true));
+      dust.length = want;
+      if (reduceMotion) drawStill();
+    }
+
+    function star(x, y, r) {
+      ctx.beginPath();
+      ctx.moveTo(x, y - r * 2.6);
+      ctx.quadraticCurveTo(x, y, x + r * 2.6, y);
+      ctx.quadraticCurveTo(x, y, x, y + r * 2.6);
+      ctx.quadraticCurveTo(x, y, x - r * 2.6, y);
+      ctx.quadraticCurveTo(x, y, x, y - r * 2.6);
+      ctx.fill();
+    }
+
+    function burst(x, y, count, power) {
+      if (reduceMotion) return;
+      for (var i = 0; i < count; i++) {
+        var a = rand(0, Math.PI * 2);
+        var v = rand(.25, 1) * power;
+        confetti.push({
+          x: x, y: y,
+          vx: Math.cos(a) * v,
+          vy: Math.sin(a) * v - power * .35,
+          w: rand(3, 7), h: rand(2, 4.5),
+          rot: rand(0, Math.PI * 2), vr: rand(-7, 7),
+          flip: rand(0, Math.PI * 2), vf: rand(5, 13),
+          life: 0, ttl: rand(1.5, 2.9),
+          star: Math.random() < .18,
+          color: pick(GOLDS)
+        });
+      }
+      if (confetti.length > 700) confetti.splice(0, confetti.length - 700);
+    }
+
+    function drawStill() {
+      ctx.clearRect(0, 0, W, H);
+      dust.forEach(function (p) {
+        ctx.globalAlpha = .5;
+        ctx.fillStyle = p.color;
+        if (p.star) star(p.x, p.y, p.r); else { ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.3); ctx.fill(); }
+      });
+      ctx.globalAlpha = 1;
+    }
+
+    var last = 0, clock = 0;
+    function frame(now) {
+      var dt = Math.min((now - last) / 1000, .05);
+      last = now;
+      clock += dt;
+      ctx.clearRect(0, 0, W, H);
+      var fadeIn = Math.min(1, clock / 3);
+
+      for (var i = 0; i < dust.length; i++) {
+        var p = dust[i];
+        p.y += p.vy * dt;
+        var x = p.x + Math.sin(clock * .5 + p.phase) * p.sway;
+        if (p.y > H + 10) { dust[i] = makeDust(false); continue; }
+        ctx.globalAlpha = fadeIn * (.25 + .6 * (.5 + .5 * Math.sin(clock * p.twinkle + p.phase)));
+        ctx.fillStyle = p.color;
+        if (p.star) star(x, p.y, p.r);
+        else { ctx.beginPath(); ctx.arc(x, p.y, p.r, 0, 6.3); ctx.fill(); }
+      }
+
+      for (var j = confetti.length - 1; j >= 0; j--) {
+        var c = confetti[j];
+        c.life += dt;
+        if (c.life > c.ttl) { confetti.splice(j, 1); continue; }
+        var drag = Math.pow(.2, dt);
+        c.vx *= drag; c.vy = c.vy * drag + 260 * dt;
+        c.x += c.vx * dt; c.y += c.vy * dt;
+        c.rot += c.vr * dt; c.flip += c.vf * dt;
+        ctx.globalAlpha = Math.min(1, (c.ttl - c.life) * 1.6);
+        ctx.fillStyle = c.color;
+        if (c.star) { star(c.x, c.y, c.w * .35 * Math.abs(Math.sin(c.flip))); continue; }
+        ctx.save();
+        ctx.translate(c.x, c.y);
+        ctx.rotate(c.rot);
+        ctx.scale(1, Math.cos(c.flip));
+        ctx.fillRect(-c.w / 2, -c.h / 2, c.w, c.h);
+        ctx.restore();
+      }
+      ctx.globalAlpha = 1;
+      if (!document.hidden) requestAnimationFrame(frame);
+    }
+
+    resize();
+    window.addEventListener('resize', resize);
+    if (window.ResizeObserver) new ResizeObserver(resize).observe(card);
+
+    if (!reduceMotion) {
+      requestAnimationFrame(function (t) { last = t; frame(t); });
+      document.addEventListener('visibilitychange', function () {
+        if (!document.hidden) requestAnimationFrame(function (t) { last = t; frame(t); });
+      });
+
+      /* one burst as the headline finishes writing itself */
+      setTimeout(function () {
+        var r = document.querySelector('.headline').getBoundingClientRect();
+        var o = card.getBoundingClientRect();
+        var y = r.top - o.top + r.height / 2;
+        burst(W * .5, y, 90, Math.min(W, 900) * .75);
+      }, 4300);
+
+      /* and one wherever the visitor taps */
+      card.addEventListener('pointerdown', function (e) {
+        if (e.target.closest('a, button')) return;
+        var o = card.getBoundingClientRect();
+        burst(e.clientX - o.left, e.clientY - o.top, 46, 420);
+      });
+
+      card.addEventListener('pointermove', function (e) {
+        if (e.pointerType === 'touch') return;
+        var o = card.getBoundingClientRect();
+        card.style.setProperty('--mx', ((e.clientX - o.left) / o.width * 100).toFixed(1) + '%');
+        card.style.setProperty('--my', ((e.clientY - o.top) / o.height * 100).toFixed(1) + '%');
+      });
+    }
+
+    /* ── Countdown to midnight, visitor's local time ───────── */
+    var MIDNIGHT = new Date(2027, 0, 1, 0, 0, 0).getTime();
+    var box = document.getElementById('countdown');
+    var out = {
+      d: document.getElementById('cd-d'), h: document.getElementById('cd-h'),
+      m: document.getElementById('cd-m'), s: document.getElementById('cd-s')
+    };
+    function two(n) { return (n < 10 ? '0' : '') + n; }
+
+    function celebrate() {
+      var n = 0;
+      var id = setInterval(function () {
+        burst(rand(W * .15, W * .85), rand(H * .15, H * .6), 70, 520);
+        if (++n > 14) clearInterval(id);
+      }, 650);
+    }
+
+    function tick() {
+      var left = MIDNIGHT - Date.now();
+      if (left <= 0) {
+        var wasCounting = !box.hidden;
+        box.hidden = true;
+        if (wasCounting) celebrate();
+        return;
+      }
+      box.hidden = false;
+      var s = Math.floor(left / 1000);
+      out.d.textContent = Math.floor(s / 86400);
+      out.h.textContent = two(Math.floor(s % 86400 / 3600));
+      out.m.textContent = two(Math.floor(s % 3600 / 60));
+      out.s.textContent = two(s % 60);
+      setTimeout(tick, 1000 - (Date.now() % 1000) + 20);
+    }
+    tick();
+  })();
+  </script>
+</body>
+</html>
