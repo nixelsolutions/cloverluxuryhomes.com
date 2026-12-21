@@ -201,7 +201,7 @@
     }
 
     .emblem {
-      width: clamp(80px, 14vmin, 140px);
+      width: clamp(88px, 15.5vmin, 150px);
       height: auto;
       overflow: visible;
       filter: drop-shadow(0 0 14px rgba(238, 207, 138, .22));
@@ -209,7 +209,7 @@
     .emblem path {
       fill: none;
       stroke: url(#foil-stroke);
-      stroke-width: 1.5;
+      stroke-width: 1.9;
       stroke-linecap: round;
       stroke-linejoin: round;
       stroke-dasharray: 1;
@@ -217,6 +217,19 @@
       animation: draw 2s cubic-bezier(.55, 0, .2, 1) forwards;
       animation-delay: calc(.35s + var(--d, 0s));
     }
+    .emblem .leaf-fine { stroke-width: .85; }
+    /* a breath of gold inside each leaf, and a small jewel between them */
+    .emblem .leaf-fill, .emblem .gem {
+      stroke: none;
+      stroke-dasharray: none;
+      fill: url(#foil-stroke);
+      opacity: 0;
+      animation: tint 1.6s ease forwards;
+      animation-delay: calc(1.6s + var(--d, 0s));
+      --to: .1;
+    }
+    .emblem .gem { --to: 1; }
+    @keyframes tint { to { opacity: var(--to); } }
     .emblem .petals {
       transform-origin: 100px 100px;
       animation: emblem-turn 2.6s cubic-bezier(.3, 0, .1, 1) .35s both;
@@ -399,10 +412,13 @@
         </defs>
         <g class="petals">
           <g class="petal">
-            <path pathLength="1" d="M100 100 C68 82 46 60 58 36 C68 17 92 19 100 40 C108 19 132 17 142 36 C154 60 132 82 100 100Z"/>
-            <path pathLength="1" style="--d:.35s" d="M100 92 C77 78 61 61 69 43 C76 30 93 32 100 48 C107 32 124 30 131 43 C139 61 123 78 100 92Z"/>
-            <path pathLength="1" style="--d:.7s" d="M100 100 L100 40"/>
-            <path pathLength="1" style="--d:.9s" d="M100 82 C90 72 82 62 80 50 M100 82 C110 72 118 62 120 50"/>
+            <path class="leaf-fill" d="M100 96 C91 84 64 72 62 48 C61 30 84 22 100 40 C116 22 139 30 138 48 C136 72 109 84 100 96Z"/>
+            <path class="leaf-edge" pathLength="1" d="M100 96 C91 84 64 72 62 48 C61 30 84 22 100 40 C116 22 139 30 138 48 C136 72 109 84 100 96Z"/>
+            <path class="leaf-fine" pathLength="1" style="--d:.35s" d="M100 85 C93 76 73 66 72 49 C71 37 88 33 100 47 C112 33 129 37 128 49 C127 66 107 76 100 85Z"/>
+            <path class="leaf-fine" pathLength="1" style="--d:.7s" d="M100 96 L100 47"/>
+            <path class="leaf-fine" pathLength="1" style="--d:.9s" d="M100 80 C92 73 84 63 82 50 M100 80 C108 73 116 63 118 50"/>
+            <path class="leaf-fine" pathLength="1" style="--d:1.05s" d="M100 68 C96 63 92 57 91 49 M100 68 C104 63 108 57 109 49"/>
+            <path class="gem" style="--d:1.5s" transform="rotate(45 100 100)" d="M100 27.5 L102.7 33 L100 38.5 L97.3 33Z"/>
           </g>
         </g>
       </svg>
